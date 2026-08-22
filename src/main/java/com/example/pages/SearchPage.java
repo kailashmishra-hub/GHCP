@@ -11,6 +11,7 @@ public class SearchPage extends BasePage {
 
     public SearchPage(WebDriver driver) {
         super(driver);
+        System.out.println("Ours is ours");
     }
 
     public void enterSearchTerm(String term) {
