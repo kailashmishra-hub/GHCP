@@ -22,7 +22,7 @@ public class SearchSteps {
 
     @When("I search for {string}")
     public void i_search_for(String term) {
-        searchPage.enterSearchTerm(term);
+        searchPage.enterSearch2Term("nbnbn");
         searchPage.clickSearch();
     }
 
