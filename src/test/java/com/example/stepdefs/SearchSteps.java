@@ -17,6 +17,7 @@ public class SearchSteps {
         driver.get("https://example.com/home");
         searchPage = new SearchPage(driver);
         loginPage.enterPassword("password1");
+        loginPage.enterPassword("password111111");
     }
 
     @When("I search for {string}")
