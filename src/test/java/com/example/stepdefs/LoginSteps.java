@@ -24,8 +24,10 @@ public class LoginSteps {
     }
 
     @And("I click login")
-    public void i_click_login() {
+    public void i_click_login() throws InterruptedException {
+
         loginPage.clickLogin();
+        Thread.sleep(1000);
     }
 
     @Then("I should be redirected to the dashboard")
