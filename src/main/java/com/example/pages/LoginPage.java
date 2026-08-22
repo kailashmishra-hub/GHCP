@@ -8,8 +8,10 @@ public class LoginPage extends BasePage {
     private By passwordField = By.id("password");
     private By loginButton = By.id("login");
 
-    public LoginPage(WebDriver driver) {
+    public LoginPage(WebDriver driver) throws InterruptedException {
+
         super(driver);
+        Thread.sleep(8000);
     }
 
     public void enterUsername(String username2) {
