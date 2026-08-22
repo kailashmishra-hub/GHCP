@@ -8,6 +8,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 public class LoginSteps {
     WebDriver driver;
     LoginPage loginPage;
+    LoginPage loginPage2;
 
     @Given("I am on the login page")
     public void i_am_on_the_login_page() throws InterruptedException {
