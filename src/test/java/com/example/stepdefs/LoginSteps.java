@@ -19,6 +19,7 @@ public class LoginSteps {
     @When("I enter username {string} and password {string}")
     public void i_enter_credentiallsis(String username2, String password3) {
         loginPage.enterUsername(username2);
+        loginPage.enterUsername(username2);
         loginPage.enterPassword(password3);
     }
 
