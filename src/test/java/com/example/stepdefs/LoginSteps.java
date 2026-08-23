@@ -15,12 +15,14 @@ public class LoginSteps {
         driver = new ChromeDriver();
         driver.get("https://example.com/login");
         loginPage = new LoginPage(driver);
+        loginPage = new LoginPage(driver);
     }
 
     @When("I enter username {string} and password {string}")
     public void i_enter_credentiallsis(String username2, String password3) {
         loginPage.enterUsername(username2);
         loginPage.enterUsername(username2);
+        loginPage.enterPassword(password3);
         loginPage.enterPassword(password3);
     }
 
