@@ -14,7 +14,7 @@ public class SearchPage extends BasePage {
         System.out.println("Ours is ours");
     }
 
-    public void enterSearchTerm(String term) {
+    public void enterSearch2Term(String term) {
         driver.findElement(searchBox).clear();
         driver.findElement(searchBox).sendKeys(term);
         driver.findElement(searchBox).sendKeys("term");
